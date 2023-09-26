@@ -1,1 +1,1 @@
-Welcome to the atrocore wiki!
+Welcome to the AtroCore wiki!
